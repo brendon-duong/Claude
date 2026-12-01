@@ -132,7 +132,13 @@ def parse_schedule(csv_text: str) -> list[Day]:
 
 def parse_drive_payload(path: str) -> list[Day]:
     """Parse a saved ``download_file_content`` result straight off disk."""
-    payload = json.load(open(path))
+    raw = open(path, encoding="utf-8-sig").read()
+    # The Drive connector used to save a JSON envelope with base64 content; since
+    # late 2026 it saves the exported CSV itself. Accept both.
+    try:
+        payload = json.loads(raw)
+    except ValueError:
+        return parse_schedule(raw)
     text = base64.b64decode(payload["content"]).decode("utf-8-sig")
     return parse_schedule(text)
 
