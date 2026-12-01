@@ -3517,6 +3517,83 @@ A name with zero matches after all three steps is a real gap worth flagging. A n
 with zero matches after only step 1 of a partial log pull is not — it is exactly this
 mistake waiting to happen again.
 
+## MORE THAN ONE POLL CAN RUN ON A DAY THE CURIA SCHEDULE SHOWS ONLY ONE — 1 Dec 2026
+
+The worst caller-facing mess this project has produced, and all of it from one wrong
+assumption. **Tuesday 1 December ran TWO polls — Corp 1000 (10 callers) and a Nelson
+poll (15 callers), 25 people in total. Curia's schedule sheet listed only Corp 1000,
+PL Staff Confirmed 10, and contained no Nelson row at all.** The schedule was read
+live from the real cells, `modifiedTime` checked, Gmail cross-checked for a poll
+change — every documented check passed, and the answer was still half the truth.
+
+**So the day's polls are whatever CALL SHEETS EXIST, not what the schedule says.**
+Before telling anyone what they are working on, or that they are not working:
+
+    search_files: title contains '<DD-MM-YYYY>'      <- every sheet built for today
+    then read the TABS of each one. Tabs are the roster. Permissions are a good
+    cross-check and matched the tabs exactly on both sheets that day.
+
+Searching Drive for one poll's name (`title contains 'Corp'`) finds that poll's sheet
+and hides the other. **Search the date.**
+
+**Never infer "no call sheet exists" from "no #call-sheets post exists".** Both sheets
+were created at 03:03 and 03:05 UTC and sat there, unannounced, while this agent told
+Brendon there were no tabs and nothing was built. Shared and announced are two separate
+facts — the same lesson already recorded for 14 Oct, repeated here because it was
+repeated in practice.
+
+**Another session may be working the same shift in parallel, posting as Brendon.**
+`#shift-changes` carried two posts about the Nelson poll ("Jayzel can't make it... Lui
+Jay is covering", then "Lovely is covering, not Lui Jay") that this session had not
+sent and did not read before acting. **Read the channel for posts from Brendon's own
+account that you did not send, before you message anyone.** A caller had to correct the
+agent herself: *"you mentioned me in Corp 1000, but I'm already in Nelson Poll."*
+
+**What it cost:** 78 DMs went out from Brendon's account asking who was free, before
+establishing what was actually running; then 12 people were told "you're not working
+tonight, don't start dialling" on the strength of the Corp sheet alone. **Nine of
+those 12 were on the Nelson sheet and several were mid-shift**, two of them with
+completes already on the board. Every reply landed in Brendon's DMs: *"I'm getting
+spammed with messages now please sort it out."*
+
+**The rule that follows: never tell a caller they are not working until you have read
+the tabs of every call sheet built for that date.** One sheet is not evidence. And
+before sending a batch of DMs from his account, establish the facts first — the asking
+is cheap, the retraction is not.
+
+Three smaller things found the same day:
+
+- **The call-sheet builder Routine (`trig_01BUoM2Vf3P4r9D1dWsiHCMt`) is DISABLED** —
+  `enabled: false`, last fired 31 Oct 2026. It has all five connectors attached. Do not
+  assume it is building anything; something or someone else built both of 1 Dec's sheets.
+- **Corp 1000 is not in `pools.STANDING`** (only `nznp` and `act` are), so it is a
+  PER_DAY poll whose numbers Curia must send. The Nelson pool that day was
+  `Nelson City Numbers December 2026 - USE FROM ROW 3002`.
+- **Each poll has its OWN survey link and they are not interchangeable.** 1 Dec: Corp
+  `29BABCC9`, Nelson `BC53525C`. Corp's link never reached Gmail at all — Brendon
+  pasted it in chat — and every Corp tab still read `LINK COMING — waiting on Curia`
+  hours into the shift, so the link had to be carried in the Slack post instead.
+
+## ZOOM PHONE WAS CANCELLED, EFFECTIVE 30 NOVEMBER 2026 — check before blaming a caller
+
+`billing@zoom.us`, 29 Nov 06:54 UTC: **"Your Zoom Phone subscription has been cancelled
+and will end on Nov 30, 2026 (UTC)."** Eight minutes earlier a separate email confirmed
+the account's **payment method had been changed by Brendon himself** — so this reads
+like a failed renewal he was trying to fix, not a deliberate cancellation. **No
+reactivation email had arrived by 1 Dec.**
+
+Reactivation path, from the email: zoom.us → **Account Management → Billing → Available
+Add-ons → Add** next to **Zoom Phone**.
+
+**Calls were still connecting on 1 Dec**, so the service was not dead across the board —
+but one caller could not dial at all, getting "the number does not exist or is no longer
+in service" on more than one number. Before treating a single caller's dialling failure
+as their own problem, check whether the account-level subscription is the cause.
+
+**A session's own `403` on `api.zoom.us` is NOT evidence about the subscription.** It
+means the session is in the wrong cloud environment (see the allowlist section above).
+Those two were nearly conflated on 1 Dec; they are unrelated.
+
 ## Build roster lists from source, never retype them by hand — 29 Sep 2026
 
 The "52 vs 53" and "how am I short on the last one if I have 53 licences"
