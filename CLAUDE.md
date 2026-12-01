@@ -3574,6 +3574,41 @@ Three smaller things found the same day:
   pasted it in chat — and every Corp tab still read `LINK COMING — waiting on Curia`
   hours into the shift, so the link had to be carried in the Slack post instead.
 
+## BRENDON'S WORD ON WHAT IS RUNNING BEATS THE CURIA SCHEDULE SHEET. ALWAYS. — Brendon, 1 Dec 2026
+
+*"Don't take into consideration the Curia 2026 schedule. Like, if I tell you that there's another poll,
+then that means there's another poll, because this came through the email... If I tell you that there's
+15 extra on, so that means 10 on the Corp poll, 15 on the Nelson poll, then you should just fill it out,
+and then there shouldn't be any issues. I'm not sure why it becomes such a problem where you just
+literally just refer to the Curia schedule like no tomorrow."*
+
+**The schedule sheet is a LAGGING INDICATOR, not the source of truth.** Curia agree changes with Brendon
+by email, text and phone call, and the sheet is updated late or not at all. This file already records the
+same lesson three separate times — 1 Oct ("the schedule sheet lags real-time asks from Curia"), 21 Sep
+("when Brendon's number disagrees with a parsed figure, the parse is the thing to doubt"), and
+24–26 Oct (a whole week of headcounts where his figures overrode the sheet). **It kept happening anyway
+because each entry was written as an exception to the schedule rather than as a rule about it.** It is a
+rule about it:
+
+- **When Brendon names a poll, that poll is running.** Do not look for a schedule row to corroborate it,
+  do not call it "unverified", and do not caveat it back to him. He has the email; the sheet does not.
+- **When Brendon gives a headcount, that is the headcount.** 10 on Corp + 15 on Nelson = 25. Build to it.
+- **A poll missing from the sheet is not evidence of anything.** The sheet showing one poll is not
+  evidence against a second one. Absence in that sheet carries no weight against his word, ever.
+- **Never tell a caller they are not working on the strength of the schedule sheet.** On 1 Dec that
+  reasoning put "you're not working tonight, don't start dialling" in front of 12 people, 9 of whom were
+  on the Nelson sheet and several mid-shift with completes on the board. The sheet is never grounds to
+  stand someone down. **Only the actual call sheet tabs are** — see the section above.
+
+**What the sheet is still good for:** days and polls Brendon has NOT spoken about, which is most weeks,
+and the `PL Staff Confirmed` column for forward planning. Read it for those. The moment his word and the
+sheet disagree, his word wins and no reconciliation is needed — don't raise it as a discrepancy, don't
+ask him to confirm it twice, just build what he said.
+
+**The one check that replaces it: search Drive by DATE for the day's call sheets** (`title contains
+'<DD-MM-YYYY>'`) and read the tabs. That finds every poll actually built, including ones the sheet and
+even the email never mentioned. Tabs beat the sheet, and Brendon beats both.
+
 ## ZOOM PHONE WAS CANCELLED, EFFECTIVE 30 NOVEMBER 2026 — check before blaming a caller
 
 `billing@zoom.us`, 29 Nov 06:54 UTC: **"Your Zoom Phone subscription has been cancelled
