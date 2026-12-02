@@ -4740,3 +4740,47 @@ Routine "succeeding" on every scheduled fire (there was nothing in it to fail). 
 attached Slack and Google Drive in the Routines UI the same evening this was found. Not
 yet re-verified against a live fire; the next Thu-Sat voting window is the first real
 test.
+
+## THE CALL SHEET TABS ARE THE ROSTER. A SLACK LIST THAT CLAIMS TO BE "TAKEN OFF THE TABS" MAY NOT BE — 2 Dec 2026
+
+Root cause of the 1 December Kharen/Leizel mess, found by comparing the live tabs against
+the posts. Both halves were the same error, mirrored:
+
+**The 1 Dec Nelson sheet (`1c4IVRsdTU7AGEMRjVQ6gXbnR9TBcEzxf0zFcOMTCOwg`) has 15 tabs, and
+`Kharen` IS NOT ONE OF THEM.** `Leizel Chun` and `Goldy Kaye` both are, with separate blocks.
+Brendon's 17:01 post that day said the opposite — it listed Kharen as one of "the correct 15",
+left Leizel off, and described itself as *"taken straight off the tabs in the two sheets."*
+It was not. Consequences:
+
+- **Kharen was told "you have been calling all afternoon" when she had made ZERO calls all
+  day** — confirmed against the fully paginated 1 Dec log (4,895 rows). She had no tab, so she
+  had nothing to dial. **This is not a no-show and there is no unworked block of hers to roll
+  forward**; nothing was ever allocated to her. The failure was ours, upstream of her.
+- **Leizel was told to stop dialling Nelson** when she had a legitimate tab, and had already
+  dialled 200 distinct numbers. She worked on to 16:54 Manila and completed all 200. She
+  should be paid for the full shift.
+- **Leizel and Goldy did NOT overlap: 0 numbers in common** (200 distinct vs 176, compared on
+  the actual dialled callee numbers, not tab ranges). Goldy was given a fresh block, not
+  Leizel's. **Nothing needs saying to Curia — no respondent was rung twice.**
+- Every one of the 15 tabs on 1 Dec was worked. There was no orphaned block on that poll.
+
+**So: before telling anyone they are or are not working, and before calling any block
+unworked, read the TABS.** `node scripts/sheets.mjs inspect <sheetId>` is one call. A roster
+post — even one from Brendon's own account, even one asserting it came from the tabs — is a
+secondary source and has now been wrong twice in two days. Kharen was told wrong things about
+her own shift twice on 1 Dec because nobody ran that one call.
+
+**Corollary for the no-show rule above:** "zero calls in the log" has a FOURTH state beyond
+worked / pulled out / never rostered — **rostered in Slack but never given a tab.** It looks
+identical to a no-show in the logs and is the opposite of one in fault terms.
+
+**2 December ran clean, for the record:** 25 of 25 worked (Nelson 15, Corp 10), zero no-shows.
+Kharen was the top caller of the whole day at 298 calls. Mercjoy (2 calls) and Jasmine (1) are
+pre-shift test dials; both gave notice and were covered by Charlene Concepcion and Diana Ines.
+Note `April Rose Suzon` was announced at 14:23 as covering Mercjoy and then superseded at
+15:52 by Charlene — April Rose never got a tab and never dialled, so she is an unused extra
+and rolls forward.
+
+**`scripts/sheets.mjs` needs `npm install googleapis` in a fresh container** (`.env.local` is
+absent and gitignored, but `GOOGLE_SERVICE_ACCOUNT_EMAIL` / `GOOGLE_PRIVATE_KEY` are on the
+environment and work). One install, then inspect/read work normally.
