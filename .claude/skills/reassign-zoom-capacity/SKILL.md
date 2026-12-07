@@ -54,7 +54,21 @@ available}` for both the calling plan and the phone numbers. Confirmed live 4 Oc
     AU/NZ Unlimited Calling Plan:    subscribed 55, assigned 55, available 0
     AU/NZ Included Phone Numbers:    subscribed 55, assigned 55, available 0
 
-**All 55 are always assigned to 55 real people account-wide — not 45 working callers plus
+**THE POOL IS NO LONGER 55. Re-checked live 7 Dec 2026: it is 25.**
+
+    AU/NZ Unlimited Calling Plan:    subscribed 25, assigned 25, available 0
+    AU/NZ Included Phone Numbers:    subscribed 25, assigned 57, available -32
+
+Almost certainly a consequence of the Zoom Phone subscription being cancelled
+effective 30 Nov 2026 (see CLAUDE.md) and coming back at a smaller tier. The
+shape of the problem is unchanged — every licence sits on a real person and
+`available` is 0, so a blocked caller still needs a named donor — but the
+**headroom is less than half what it was**, and a shift bigger than ~25 callers
+can no longer be covered by reassignment at all, however safe the donors are.
+Run the `/phone/plans` check every time rather than trusting either figure;
+`available: -32` on the numbers line also wants Brendon's eye.
+
+**All of them are always assigned to real people account-wide — not 45 working callers plus
 10 spare.** The headcount being bigger than today's roster does not mean there is slack to
 draw on; every licence already sits on someone, so a blocked caller always needs a named
 donor, never a fresh assignment from nowhere. Run this check first, in one call, instead
