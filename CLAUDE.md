@@ -71,6 +71,16 @@ tally counts matching the sections.
 It is a **snapshot, not live**, and the page says so. Do not describe it to
 Brendon as live.
 
+## Standing instruction: numbers come from Curia's shared pool ONLY via the draw skill — Brendon, 21 Dec 2026
+
+Every time Auckland (or any Curia shared-pool) numbers are taken, use
+`.claude/skills/draw-auckland-numbers/draw_pool.py`. In one run it draws the numbers, shades
+them green on **Curia's** sheet (`1Ujyi7pTyl1K5lIftd0YW6xKn5CejbuKjdAyL8FTdwo4`) and renames
+the file `... USE FROM <next ID>` in Curia's own wording, then verifies all three from the live
+sheet. Never shade or rename as a later step, and never on a copy. The same mistake happened
+on 14, 15 and 21 Dec, caused double-dialling, and left Reza renaming the file himself. Read
+the skill.
+
 ## Standing instruction: keep the Pacific Link Roster page current
 
 `https://claude.ai/artifact/1dtZ8vBum5BQuN9fG11yGN` — **"Pacific Link Roster"**.
