@@ -34,7 +34,8 @@ def colours(a, b):
     out = []
     for x in rows:
         c = (x.get('values') or [{}])[0].get('effectiveFormat', {}).get('backgroundColor', {})
-        out.append(not (round(c.get('red', 1), 2) == 1 and round(c.get('green', 1), 2) == 1 and round(c.get('blue', 1), 2) == 1))
+        # Sheets omits zero channels: {'red': 1} is pure RED (Curia's mark), not white. Empty = default white.
+        out.append(bool(c) and not all(round(c.get(k, 0), 2) == 1 for k in ('red', 'green', 'blue')))
     out += [False] * (b - a + 1 - len(out))
     return out  # True = shaded (used by Curia or us)
 
